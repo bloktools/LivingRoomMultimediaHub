@@ -1,0 +1,96 @@
+{
+    "MENU_OPTIONS": {
+        "PLAY_DISC": {
+            "TITLE": "Play Disc",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_PLAY_DISC",
+            "CONDITIONS_AVAILABLE": [
+                "CD_CAPABLE",
+                "DVD_CAPABLE",
+                "BD_CAPABLE"
+            ]
+        },
+        "LOCAL_VIDEO": {
+            "TITLE": "Local Videos",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_LOCAL_VIDEO",
+            "CONDITIONS_AVAILABLE": [
+                "VIDEO_FOLDER_ACCESS"
+            ]
+        },
+        "LOCAL_MUSIC": {
+            "TITLE": "Local Music",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_LOCAL_MUSIC",
+            "CONDITIONS_AVAILABLE": [
+                "MUSIC_FOLDER_ACCESS"
+            ]
+        },
+        "LOCAL_PICTURES": {
+            "TITLE": "Local Photos",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_LOCAL_PHOTOS",
+            "CONDITIONS_AVAILABLE": [
+                "PICTURE_FOLDER_ACCESS"
+            ]
+        },
+        "ABSTRACT_STREAMING_SERVICE_1": {
+            "TITLE": "ABSTRACT_STREAMING_SERVICE_1",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_STREAMING_SERVICE_1",
+            "CONDITIONS_AVAILABLE": [
+                "INTERNET_ACCESS"
+            ]
+        },
+        "ABSTRACT_STREAMING_SERVICE_2": {
+            "TITLE": "ABSTRACT_STREAMING_SERVICE_2",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_STREAMING_SERVICE_2",
+            "CONDITIONS_AVAILABLE": [
+                "INTERNET_ACCESS"
+            ]
+        },
+        "ABSTRACT_STREAMING_SERVICE_3": {
+            "TITLE": "ABSTRACT_STREAMING_SERVICE_3",
+            "FAVICON": "",
+            "ACTION": "ABSTRACT_STREAMING_SERVICE_3",
+            "CONDITIONS_AVAILABLE": [
+                "INTERNET_ACCESS"
+            ]
+        },
+        "VIEW_APPLETS": {
+            "TITLE": "View Apps",
+            "FAVICON": "",
+            "ACTION": "OPEN_APPLET_DASHBOARD",
+            "CONDITIONS_AVAILABLE": []
+        },
+        "AV_SOURCE": {
+            "TITLE": "TV Source",
+            "FAVICON": "",
+            "ACTION": "CHANGE_AV_SOURCE",
+            "CONDITIONS_AVAILABLE": [
+                "AV_CONTROL_CAPABILITY"
+            ]
+        }
+    },
+    "MENU_BAR_OPTIONS": {
+        "PLAY": {
+            "IMAGE_LINK": "",
+            "FALLBACK_TITLE": "Play",
+            "ACTION": ""
+        },
+        "SHARE": {
+            "IMAGE_LINK": "",
+            "FALLBACK_TITLE": "Share",
+            "ACTION": ""
+        },
+        "DELETE": {
+            "IMAGE_LINK": "",
+            "FALLBACK_TITLE": "Delete",
+            "ACTION": ""
+        }
+    },
+    "styleSettings": {
+        "primaryColor": "#572791"
+    }
+}

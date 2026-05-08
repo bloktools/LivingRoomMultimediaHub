@@ -1,0 +1,222 @@
+/* Frutiger */
+@font-face {
+    font-family: Frutiger;
+    src: url('./assets/fonts/frutiger/Frutiger.woff');
+}
+@font-face {
+    font-family: Frutiger;
+    font-weight: bold;
+    src: url('./assets/fonts/frutiger/Frutiger_bold.woff');
+}
+
+/* Helvetica Neue */
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: normal;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueRoman.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 900;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueBlack.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 900;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueBlackItalic.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 700;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueBold.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 700;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueBoldItalic.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 800;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueHeavy.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 800;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueHeavyItalic.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: normal;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueItalic.ttf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 300;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueLight.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 300;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueLightItalic.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 500;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueMedium.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 500;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueMediumItalic.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 100;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueThin.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 100;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueThinItalic.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 200;
+    font-style: normal;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueUltraLight.otf');
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    font-weight: 200;
+    font-style: italic;
+    src: url('./assets/fonts/helvetica_neue/HelveticaNeueUltraLightItalic.otf');
+}
+
+:root {
+    --primaryColor: #572791;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    /* custom background video can go here later */
+    color: white;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.menu-button-container {
+    width: 50vw;
+    height: 50svh;
+    padding-left: 5vw;
+    padding-top: 12svh;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    gap: 0;
+}
+.applet-button-container {
+    width: 80vw;
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: top;
+    gap: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 12svh 5vw;
+}
+
+.menu-button-wrapper, .applet-button-wrapper {
+    padding: 0em;
+    display: block;
+    /* margin-top: 1.5svh; */
+    transition: 300ms cubic-bezier(.14,-0.01,0,1.01);
+    width: auto;
+}
+
+.menu-button, .applet-button {
+    display: block;
+    width: auto;
+    height: 6svh;
+    /* background: radial-gradient(150% 100% at top center, rgb(from var(--primaryColor) r g b / 0.4), rgb(from var(--primaryColor) r g b / 0.1)); */
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    text-align: left;
+    padding: 0 2vw;
+    transition: 300ms cubic-bezier(.14,-0.01,0,1.01);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 0.04em;
+    position: relative;
+    user-select: none;
+    font-weight: 300;
+}
+/* .menu-button:after, .applet-button:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(100% 70% at top center, #ffffff22, #ffffff09);
+    border-radius: 1rem;
+} */
+
+.menu-button-wrapper:hover, .applet-button-wrapper:hover {
+    padding-left: 4em;
+}
+
+.menu-button-wrapper:hover .menu-button, .applet-button-wrapper:hover .applet-button {
+    /* transform: scale(1.04);
+    filter: brightness(1.2) contrast(1.5); */
+    transform: scale(1.33);
+    /* font-weight: 500; */
+    /* margin: 1em; */
+    text-shadow:    0 0 1em white,
+                    0 0 0.2em white;
+    height: 9svh;
+}
+.menu-button:active, .menu-button:focus, .applet-button:active, .applet-button:focus {
+    transform:scale(0.8);
+}
+
+.home-button {
+    z-index: 1000 !important;
+    aspect-ratio: 1/1;
+    position: absolute;
+    bottom: 20px; 
+    left: 20px;
+    font-size: 1em;
+    border: none;
+    background: transparent;
+    color: white;
+    text-decoration: none;
+    transition: 300ms cubic-bezier(.14,-0.01,0,1.01);
+}
+.home-button:hover {
+    text-shadow:    0 0 1em white,
+                    0 0 0.2em white;
+    transform: scale(1.1);
+}
