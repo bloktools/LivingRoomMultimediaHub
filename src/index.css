@@ -107,12 +107,27 @@
     src: url('./assets/fonts/helvetica_neue/HelveticaNeueUltraLightItalic.otf');
 }
 
+@keyframes FlyIn {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
 :root {
     --primaryColor: #572791;
+    --transitionSpeed1: 500ms;
+    --flyInSpeed: 1200ms;
+    --cubicBezier1: cubic-bezier(.14,-0.01,0,1.01);
 }
 
 * {
     box-sizing: border-box;
+    outline: none;
 }
 
 body {
@@ -120,11 +135,12 @@ body {
     /* custom background video can go here later */
     color: white;
     font-family: "Helvetica Neue", Arial, sans-serif;
+    overflow: hidden;
 }
 
 .menu-button-container {
     width: 50vw;
-    height: 50svh;
+    height: 100svh;
     padding-left: 5vw;
     padding-top: 12svh;
     display: flex;
@@ -132,6 +148,9 @@ body {
     align-items: left;
     justify-content: center;
     gap: 0;
+    position: absolute;
+    left: 0;
+    top: 0;
 }
 .applet-button-container {
     width: 80vw;
@@ -147,15 +166,15 @@ body {
     padding: 12svh 5vw;
 }
 
-.menu-button-wrapper, .applet-button-wrapper {
+.abstract-button-wrapper, .menu-button-wrapper, .applet-button-wrapper {
     padding: 0em;
     display: block;
     /* margin-top: 1.5svh; */
-    transition: 300ms cubic-bezier(.14,-0.01,0,1.01);
+    transition: var(--transitionSpeed1) var(--cubicBezier1);
     width: auto;
 }
 
-.menu-button, .applet-button {
+.abstract-button, .menu-button, .applet-button {
     display: block;
     width: auto;
     height: 6svh;
@@ -166,11 +185,12 @@ body {
     font-size: 1.5em;
     text-align: left;
     padding: 0 2vw;
-    transition: 300ms cubic-bezier(.14,-0.01,0,1.01);
+    transition: var(--transitionSpeed1) var(--cubicBezier1);
     font-family: "Helvetica Neue", Arial, sans-serif;
     letter-spacing: 0.04em;
     position: relative;
     user-select: none;
+    margin-bottom: 0.5em;
     font-weight: 300;
 }
 /* .menu-button:after, .applet-button:after {
@@ -183,22 +203,29 @@ body {
     background: radial-gradient(100% 70% at top center, #ffffff22, #ffffff09);
     border-radius: 1rem;
 } */
+/* 
+.abstract-button-wrapper:hover, .menu-button-wrapper:hover, .applet-button-wrapper:hover {
+    padding-left: 4em;
+} */
 
-.menu-button-wrapper:hover, .applet-button-wrapper:hover {
+.abstract-button-wrapper.keyboard-selected, .menu-button-wrapper.keyboard-selected, .applet-button-wrapper.keyboard-selected {
     padding-left: 4em;
 }
 
-.menu-button-wrapper:hover .menu-button, .applet-button-wrapper:hover .applet-button {
-    /* transform: scale(1.04);
-    filter: brightness(1.2) contrast(1.5); */
+/* .abstract-button-wrapper:hover .abstract-button, .menu-button-wrapper:hover .menu-button, .applet-button-wrapper:hover .applet-button {
     transform: scale(1.33);
-    /* font-weight: 500; */
-    /* margin: 1em; */
+    text-shadow:    0 0 1em white,
+                    0 0 0.2em white;
+    height: 9svh;
+} */
+
+.abstract-button-wrapper.keyboard-selected .abstract-button, .menu-button-wrapper.keyboard-selected .menu-button, .applet-button-wrapper.keyboard-selected .applet-button {
+    transform: scale(1.33);
     text-shadow:    0 0 1em white,
                     0 0 0.2em white;
     height: 9svh;
 }
-.menu-button:active, .menu-button:focus, .applet-button:active, .applet-button:focus {
+.abstract-button:active, .abstract-button:focus, .menu-button:active, .menu-button:focus, .applet-button:active, .applet-button:focus {
     transform:scale(0.8);
 }
 
@@ -213,10 +240,79 @@ body {
     background: transparent;
     color: white;
     text-decoration: none;
-    transition: 300ms cubic-bezier(.14,-0.01,0,1.01);
+    transition: var(--transitionSpeed1) var(--cubicBezier1);
 }
 .home-button:hover {
     text-shadow:    0 0 1em white,
                     0 0 0.2em white;
     transform: scale(1.1);
 }
+
+.flies-in {
+    opacity: 0;
+    animation: FlyIn var(--flyInSpeed) var(--cubicBezier1) forwards;
+}
+
+.menu-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 10svh;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 1vw;
+    padding: 0 5vw;
+    background: linear-gradient(to bottom, 0% #000, 5% #000, 55% #00000000);
+}
+.menu-bar-button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    text-align: left;
+    transition: var(--transitionSpeed1) var(--cubicBezier1);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 0.04em;
+    position: relative;
+    user-select: none;
+    filter: invert();
+    width: 3em;
+    height: 2em;
+}
+/* .menu-bar-button:hover {
+    transform: scale(1.33);
+} */
+.menu-bar-button.keyboard-selected {
+    transform: scale(1.33);
+}
+.menu-bar-button:active, .menu-bar-button:focus {
+    transform:scale(0.8);
+}
+.menu-bar-button img {
+    width: 1em;
+    height: 0.75em;
+}
+/* .menu-bar-button:hover img {
+    filter: drop-shadow(0 0 0.2em black);
+} */
+/* .readjust {
+    width: 1.5em;
+    height: 1.5em;
+} */
+
+.flies-in:nth-child(1) { animation-delay: 0ms; }
+.flies-in:nth-child(2) { animation-delay: 100ms; }
+.flies-in:nth-child(3) { animation-delay: 200ms; }
+.flies-in:nth-child(4) { animation-delay: 300ms; }
+.flies-in:nth-child(5) { animation-delay: 400ms; }
+.flies-in:nth-child(6) { animation-delay: 500ms; }
+.flies-in:nth-child(7) { animation-delay: 600ms; }
+.flies-in:nth-child(8) { animation-delay: 700ms; }
+.flies-in:nth-child(9) { animation-delay: 800ms; }
+.flies-in:nth-child(10) { animation-delay: 900ms; }
+.flies-in:nth-child(11) { animation-delay: 1000ms; }
+.flies-in:nth-child(12) { animation-delay: 1100ms; }
+.flies-in:nth-child(13) { animation-delay: 1200ms; }
+.flies-in:nth-child(n + 14) { animation-delay: 1300ms; }

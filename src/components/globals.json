@@ -75,22 +75,30 @@
     },
     "MENU_BAR_OPTIONS": {
         "PLAY": {
-            "IMAGE_LINK": "",
+            "IMAGE_LINK": "/assets/svg/batch_Layer1.svg",
             "FALLBACK_TITLE": "Play",
-            "ACTION": ""
+            "ACTION": "",
+            "SUBACTION": {
+                "PAUSE": {
+                    "IMAGE_LINK": "/assets/svg/batch_Layer2.svg",
+                    "FALLBACK_TITLE": "Pause",
+                    "ACTION": ""
+                }
+            }
         },
         "SHARE": {
-            "IMAGE_LINK": "",
+            "IMAGE_LINK": "/assets/svg/icons_276_Layer_57.svg",
             "FALLBACK_TITLE": "Share",
             "ACTION": ""
         },
         "DELETE": {
-            "IMAGE_LINK": "",
+            "IMAGE_LINK": "/src/assets/svg/batch_Layer2.svg",
             "FALLBACK_TITLE": "Delete",
             "ACTION": ""
         }
     },
     "styleSettings": {
         "primaryColor": "#572791"
-    }
+    },
+    "VIDEO_FOLDER_PATH": "E:\\physical-media"
 }

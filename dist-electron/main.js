@@ -12,13 +12,13 @@ function createWindow() {
 	win = new BrowserWindow({
 		icon: path.join(process.env.VITE_PUBLIC, "electron-vite.svg"),
 		webPreferences: {
-			preload: path.join(__dirname, "preload.mjs"),
-			nodeIntegration: true,
+			preload: path.join(__dirname, "../dist-electron/preload.mjs"),
+			nodeIntegration: false,
 			contextIsolation: true
 		}
 	});
 	if (process.env.VITE_DEV_SERVER_URL) win.loadURL(process.env.VITE_DEV_SERVER_URL);
-	else win.loadFile(path.join(process.env.DIST, "index.html"));
+	else win.loadFile("dist/index.html");
 }
 app.on("ready", () => {});
 app.on("window-all-closed", () => {

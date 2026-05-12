@@ -1,0 +1,52 @@
+{
+    "root": {
+        "back": {
+            "title": "Back",
+            "page": "../",
+            "passwordRequired": false
+        },
+        "general": {
+            "title": "General",
+            "page": "general",
+            "passwordRequired": false
+        },
+        "accessibility": {
+            "title": "Accessibility",
+            "page": "accessibility",
+            "passwordRequired": false
+        },
+        "network": {
+            "title": "Network",
+            "page": "network",
+            "passwordRequired": false
+        },
+        "app_settings": {
+            "title": "App Settings",
+            "page": "app_settings",
+            "passwordRequired": false
+        }
+    },
+    "general": {
+        "date_and_time": {
+            "title": "Date and Time",
+            "page": "date_and_time",
+            "passwordRequired": false
+        }
+    },
+    "date_and_time": {
+        "set_date": {
+            "title": "Set Date",
+            "action": "set_date_prompt",
+            "passwordRequired": false
+        },
+        "set_time": {
+            "title": "Set Time and Time Zone",
+            "action": "set_time_prompt"
+        },
+        "set_server": {
+            "title": "Set Time Server",
+            "action": "set_time_server_prompt",
+            "passwordRequired": true
+        }
+    }
+}

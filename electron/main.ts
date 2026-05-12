@@ -17,16 +17,16 @@ function createWindow() {
     // height: 1080,
     // fullscreen: true,
     webPreferences: {
-      preload: path.join(__dirname, 'preload.mjs'),
-      nodeIntegration: true,
-      contextIsolation: true, // Standard for simple projects; change for higher security
+      preload: path.join(__dirname, '../dist-electron/preload.mjs'),
+      nodeIntegration: false,
+      contextIsolation: true,
     },
   })
 
   if (process.env.VITE_DEV_SERVER_URL) {
     win.loadURL(process.env.VITE_DEV_SERVER_URL)
   } else {
-    win.loadFile(path.join(process.env.DIST!, 'index.html'))
+    win.loadFile('dist/index.html')
   }
 }
 
@@ -51,7 +51,6 @@ ipcMain.handle('list-files', async (_, folderPath: string) => {
 
 ipcMain.handle('delete-file', async (_, filePath: string) => {
   try {
-    // shell.trashItem is safer than fs.unlink as it moves to Recycle Bin
     await shell.trashItem(filePath);
     return { success: true };
   } catch (err: any) {

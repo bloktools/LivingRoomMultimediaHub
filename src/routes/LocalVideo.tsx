@@ -1,19 +1,24 @@
-import React from 'react'
 import { Link } from 'react-router';
 import MenuBar from '../components/MenuBar';
-import { ipcMain } from 'electron';
-import fs from 'fs/promises';
+import FileSystemBrowser from '../components/FileSystemBrowser';
+import globals from '../components/globals.json';
 
 const LocalVideo = () => {
+    const videoFolderPath = globals.VIDEO_FOLDER_PATH || 'C:/Videos';
+
     return (
         <>
             <MenuBar />
             
-                <Link to="/">
-                    <button className="home-button">
-                        Home
-                    </button>
-                </Link>
+            <div className="file-system-container">
+                <FileSystemBrowser folderPath={videoFolderPath} />
+            </div>
+
+            <Link to="/">
+                <button className="home-button">
+                    Home
+                </button>
+            </Link>
         </>
     )
 }

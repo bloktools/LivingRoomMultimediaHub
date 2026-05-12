@@ -1,17 +1,21 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
 import electron from 'vite-plugin-electron/simple'
+import react from '@vitejs/plugin-react'
 
-export default defineConfig({
+export default {
   plugins: [
     react(),
     electron({
       main: {
-        entry: 'electron/main.ts', 
+        entry: 'electron/main.ts',
       },
       preload: {
-        input: 'electron/preload.ts', 
+        input: 'electron/preload.ts',
       },
     }),
   ],
-})
+  build: {
+    rollupOptions: {
+      external: ['electron'],
+    },
+  },
+}

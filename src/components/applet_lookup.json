@@ -2,6 +2,6 @@
     "SETTINGS": {
         "TITLE": "Settings",
         "FAVICON": "",
-        "PATH": "/applets/built_in/Settings"
+        "PATH": "/applets/built_in/settings"
     }
 }

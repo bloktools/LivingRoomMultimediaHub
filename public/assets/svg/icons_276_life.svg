@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+
+<svg
+   version="1.1"
+   x="0px"
+   y="0px"
+   width="96.865997"
+   height="96.865997"
+   viewBox="0 0 96.866 96.866"
+   enable-background="new 0 0 1556.038 1776.033"
+   xml:space="preserve"
+   id="svg863"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+   id="defs863" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<g
+   id="life"
+   transform="translate(-929.37102,-904.75102)">
+	<defs
+   id="defs480"><filter
+     id="Adobe_OpacityMaskFilter_6_"
+     filterUnits="userSpaceOnUse"
+     x="929.37201"
+     y="904.75201"
+     width="96.863998"
+     height="96.864998">
+			<feColorMatrix
+   type="matrix"
+   values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"
+   id="feColorMatrix480" />
+		</filter></defs>
+	<mask
+   maskUnits="userSpaceOnUse"
+   x="929.372"
+   y="904.752"
+   width="96.864"
+   height="96.865"
+   id="SVGID_36_">
+		<g
+   filter="url(#Adobe_OpacityMaskFilter_6_)"
+   id="g494">
+			
+				<radialGradient
+   id="SVGID_37_"
+   cx="976.64838"
+   cy="952.95898"
+   r="61.335899"
+   gradientTransform="matrix(0.7983,0,0,0.7983,198.1445,192.1711)"
+   gradientUnits="userSpaceOnUse">
+				<stop
+   offset="0.8696"
+   style="stop-color:#000000"
+   id="stop480" />
+				<stop
+   offset="0.882"
+   style="stop-color:#070707"
+   id="stop481" />
+				<stop
+   offset="0.9001"
+   style="stop-color:#1B1B1B"
+   id="stop482" />
+				<stop
+   offset="0.9218"
+   style="stop-color:#3B3B3B"
+   id="stop483" />
+				<stop
+   offset="0.9462"
+   style="stop-color:#686868"
+   id="stop484" />
+				<stop
+   offset="0.9729"
+   style="stop-color:#A1A1A1"
+   id="stop485" />
+				<stop
+   offset="1"
+   style="stop-color:#E3E3E3"
+   id="stop486" />
+			</radialGradient>
+			<circle
+   fill="url(#SVGID_37_)"
+   cx="977.80298"
+   cy="952.91803"
+   r="48.965"
+   id="circle486" />
+			
+				<radialGradient
+   id="SVGID_38_"
+   cx="976.64838"
+   cy="953.06927"
+   r="58.618"
+   gradientTransform="matrix(0.7983,0,0,0.7983,198.1445,192.1711)"
+   gradientUnits="userSpaceOnUse">
+				<stop
+   offset="0.8161"
+   style="stop-color:#000000"
+   id="stop487" />
+				<stop
+   offset="0.8495"
+   style="stop-color:#070707"
+   id="stop488" />
+				<stop
+   offset="0.8985"
+   style="stop-color:#1B1B1B"
+   id="stop489" />
+				<stop
+   offset="0.9567"
+   style="stop-color:#3B3B3B"
+   id="stop490" />
+				<stop
+   offset="1"
+   style="stop-color:#575757"
+   id="stop491" />
+			</radialGradient>
+			<path
+   fill="url(#SVGID_38_)"
+   d="m 1023.762,952.264 c 0.473,5.053 1.846,8.018 -2.357,14.621 -3.293,1.352 -0.783,9.422 -6.566,12.699 -5.291,6.422 -5.391,9.592 -10.014,10.012 -2.867,0.691 -6.885,4.055 -12.699,6.566 -9.939,1.814 -7.414,4.377 -14.621,2.359 -3.98,4.879 -10.299,-3.676 -14.617,-2.359 -5.074,-4.158 -5.947,-2.775 -12.699,-6.566 -3.563,0.434 -10.439,-16.471 -10.014,-10.012 1.205,-5.668 -1.205,-10.674 -6.566,-12.699 -4.578,-8.441 2.867,-8.572 -2.359,-14.621 8.072,-8.514 -1.406,-14.135 2.359,-14.621 -1.617,-2.91 5.441,-5.926 7.072,-10.938 1.381,-4.242 5.811,-7.77 10.244,-11.043 2.053,-4.668 8.645,-8.041 12.773,-6.254 7.947,-3.385 11.328,-3.549 13.807,-3.4 2.875,1.43 12.463,3.391 14.621,2.357 6.309,1.91 8.723,0.707 12.699,6.566 4.172,3.568 9.297,14.389 10.014,10.014 6.844,4.061 1.152,9.211 6.566,12.697 -1.206,0.462 1.839,11.592 2.357,14.622 z"
+   id="path491" />
+			
+				<radialGradient
+   id="SVGID_39_"
+   cx="374.86081"
+   cy="1411.9121"
+   r="49.9133"
+   gradientTransform="matrix(-0.7253,0.49,-0.49,-0.7253,1941.525,1794.0831)"
+   gradientUnits="userSpaceOnUse">
+				<stop
+   offset="0.8227"
+   style="stop-color:#000000"
+   id="stop492" />
+				<stop
+   offset="0.9853"
+   style="stop-color:#070707"
+   id="stop493" />
+				<stop
+   offset="1"
+   style="stop-color:#080808"
+   id="stop494" />
+			</radialGradient>
+			<path
+   fill="url(#SVGID_39_)"
+   d="m 942.619,978.211 c -3,-3.658 -5.609,-5.234 -5.811,-12.533 1.84,-2.766 -4.314,-7.691 -1.555,-13.242 0.734,-7.727 -0.842,-10.23 2.512,-12.969 1.854,-2.031 3.203,-6.729 6.385,-11.705 6.734,-6.592 3.445,-7.256 10.068,-9.459 0.529,-5.85 9.881,-2.537 12.531,-5.811 6.092,0.566 6.043,-0.959 13.246,-1.555 2.525,-2.195 16.666,7.279 12.967,2.51 2.027,5.01 6.504,7.621 11.703,6.387 7.949,4.135 2.262,8.123 9.459,10.068 -1.791,10.795 8.469,10.191 5.813,12.531 2.77,1.406 -3.73,9.709 1.555,13.244 3.738,1.828 -0.795,8.123 -2.51,12.967 0.85,4.68 -2.262,10.932 -6.387,11.707 -4.375,6.766 -8.074,8.275 -10.068,9.455 -2.967,0.396 -11.4,3.887 -12.533,5.813 -5.871,1.818 -7.107,4.008 -13.242,1.555 -5.088,-0.576 -14.699,-6.264 -12.969,-2.51 -7.408,0.436 -3.883,-10.635 -11.707,-6.383 0.694,-0.988 -7.472,-8.002 -9.457,-10.07 z"
+   id="path494" />
+		</g>
+	</mask>
+	
+		<radialGradient
+   id="SVGID_40_"
+   cx="976.64941"
+   cy="953.29303"
+   r="60.669899"
+   gradientTransform="matrix(0.7983,0,0,0.7983,198.1445,192.1711)"
+   gradientUnits="userSpaceOnUse">
+		<stop
+   offset="0.5318"
+   style="stop-color:#000000"
+   id="stop495" />
+		<stop
+   offset="0.567"
+   style="stop-color:#030507"
+   id="stop496" />
+		<stop
+   offset="0.6185"
+   style="stop-color:#0D131B"
+   id="stop497" />
+		<stop
+   offset="0.68"
+   style="stop-color:#1C2B3B"
+   id="stop498" />
+		<stop
+   offset="0.7494"
+   style="stop-color:#324B68"
+   id="stop499" />
+		<stop
+   offset="0.8252"
+   style="stop-color:#4E74A1"
+   id="stop500" />
+		<stop
+   offset="0.9053"
+   style="stop-color:#6FA6E6"
+   id="stop501" />
+		<stop
+   offset="0.9097"
+   style="stop-color:#71A9EA"
+   id="stop502" />
+		<stop
+   offset="0.9465"
+   style="stop-color:#5BC3DE"
+   id="stop503" />
+		<stop
+   offset="1"
+   style="stop-color:#F0F0F0"
+   id="stop504" />
+	</radialGradient>
+	<circle
+   mask="url(#SVGID_36_)"
+   fill="url(#SVGID_40_)"
+   cx="977.80402"
+   cy="953.18402"
+   r="48.432999"
+   id="circle504"
+   style="fill:url(#SVGID_40_)" />
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>

@@ -1,10 +1,20 @@
 import { useState, useEffect } from 'react'
 import './index.css'
 import MenuButton from './components/MenuButton.tsx'
+import MenuBar from './components/MenuBar.tsx'
+import { useKeyboardNavigation } from './hooks/useKeyboardNavigation'
 import globals from './components/globals.json';
 
 function App() {
   const [loading, setLoading] = useState(true);
+  
+  const menuOptions = globals.MENU_OPTIONS;
+  const menuItems = Object.entries(menuOptions);
+  
+  const { selectedIndex, itemRefs } = useKeyboardNavigation({
+    itemCount: menuItems.length,
+    direction: 'vertical'
+  });
 
   useEffect(() => {
     fetch('/components/globals.json')
@@ -24,8 +34,6 @@ function App() {
     setLoading(false);
   }, []);
 
-  const menuOptions = globals.MENU_OPTIONS;
-
   if (loading) {
     return (
       <div className="loader-container" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh' }}>
@@ -36,13 +44,20 @@ function App() {
 
   return (
     <>
+      <MenuBar />
       <div className="menu-button-container">
-        {Object.entries(menuOptions).map(([key, data]) => (
+        {menuItems.map(([key, data], index) => (
           <MenuButton
             key={key}
+            ref={(el) => {
+              if (itemRefs.current) {
+                itemRefs.current[index] = el
+              }
+            }}
             favicon={data.FAVICON}
             action={data.ACTION}
             conditions={[]}
+            isSelected={selectedIndex === index}
           >
             {data.TITLE}
           </MenuButton>
